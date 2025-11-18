@@ -1,16 +1,19 @@
-# train_schedule
+# 🚆 AI Trip – Train Schedule & Route App
 
-A new Flutter project.
+**Flutter & Backend Graduation Project**
 
-## Getting Started
+AI Trip is a smart train scheduling mobile application that allows users to find the **latest train times** and view routes between stations.  
+The system is developed by a **Flutter frontend team** and a **backend team** handling APIs and real-time train data.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📌 Project Overview
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+AI Trip helps users plan their journeys by providing:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Real-time train schedules.  
+- Route information including intermediate stops.  
+- Departure and arrival times.  
+- Quick and easy trip planning for travelers.
+
+The **Flutter app** focuses on **displaying data**, **user interaction**, and **smooth UI**, while the backend team manages **data fetching, API services, and route processing**.
